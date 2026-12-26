@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -1639,7 +1639,7 @@ source = { git = "https://github.com/goduni/unihttp.git#c5b54e7262debe88c681e956
 
 [[package]]
 name = "unihttp-openapi-generator"
-version = "0.3.1"
+version = "0.3.2"
 source = { editable = "." }
 dependencies = [
     { name = "httpx" },

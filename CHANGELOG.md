@@ -5,6 +5,15 @@ All notable changes to this project are documented here. The format follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html) — while at `0.x`, a breaking
 change bumps the minor version.
 
+## [0.3.2] — 2026-12-26
+
+### Fixed
+
+- **The generator package is now marked as typed (`py.typed`).**
+  `unihttp_openapi_generator` already carried inline type annotations, but its built
+  wheel omitted the PEP 561 `py.typed` marker, causing `mypy --strict` to report
+  `import-untyped` when importing from the installed package (#12).
+
 ## [0.3.1] — 2026-08-17
 
 ### Fixed
@@ -125,6 +134,7 @@ gate now checks what a user actually gets.
 
 Initial release.
 
+[0.3.2]: https://github.com/goduni/unihttp-openapi-generator/releases/tag/v0.3.2
 [0.3.1]: https://github.com/goduni/unihttp-openapi-generator/releases/tag/v0.3.1
 [0.3.0]: https://github.com/goduni/unihttp-openapi-generator/releases/tag/v0.3.0
 [0.2.0]: https://github.com/goduni/unihttp-openapi-generator/releases/tag/v0.2.0
